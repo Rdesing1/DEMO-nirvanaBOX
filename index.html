@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DEMO NirvanaBOX</title>
+  <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#inicio" class="logo"><img src="./images/logo.png" alt="Nirvana BOX">Nirvana BOX</a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="menu">
+        <a href="#programas">Programas</a>
+        <a href="#coaches">Coach</a>
+        <a href="#planes">Membresías</a>
+        <a href="#nosotros">Nosotros</a>
+        <a class="btn btn-sm" href="#contacto">Únete</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <img class="hero-bg" src="./images/background-hero.avif" alt="">
+        <div class="container hero-inner">
+            <img class="hero-img" src="./images/gonzalo_hero_v2.png" alt="Coach de Nirvana Box">
+        <div class="hero-text">
+            <h1>Forjado con <span class="h1-span">disciplina</span></h1>
+            <p>Entrena con propósito. Hazte más fuerte cada día.</p>
+        <div class="actions">
+            <a class="btn" href="#planes">Ver membresías</a>
+            <a class="link" href="#">Ver video</a>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Programas -->
+    <section class="section container" id="programas">
+      <h2>Programas de entrenamiento</h2>
+      <div class="grid programs">
+        <article class="card"><img class="img-programas" src="./images/fuerza.jpg" alt="Fuerza"><div class="card-body"><h3>Fuerza</h3><p>Domina la sentadilla, el peso muerto y los presses. Progresa carga a carga con buena técnica.</p><a class="btn btn-sm" href="#planes">Ver más</a></div></article>
+        <article class="card"><img class="img-programas" src="./images/personalizado.avif" alt="personalizado"><div class="card-body"><h3>Personalizado</h3><p>Un plan a tu medida, con un coach que corrige tu técnica y sigue tu progreso.</p><a class="btn btn-sm" href="#planes">Ver más</a></div></article>
+        <article class="card"><img class="img-programas" src="./images/hiit.avif" alt="hiit"><div class="card-body"><h3>HIIT</h3><p>Intervalos intensos con pausas cortas para mejorar tu resistencia en menos tiempo.</p><a class="btn btn-sm" href="#planes">Ver más</a></div></article>
+        <article class="card"><img class="img-programas" src="./images/acondicionamiento.avif" alt="Descripción de la imagen"><div class="card-body"><h3>Acondicionamiento</h3><p>Trabaja capacidad aeróbica, agilidad y movilidad para rendir mejor dentro y fuera del box.</p><a class="btn btn-sm" href="#planes">Ver más</a></div></article>
+      </div>
+    </section>
+
+  <section class="section container" id="coaches">
+    <h2>Nuestro coach</h2>
+    <div class="coach-unico">
+      <article class="card">
+        <img src="./images/couch.avif" alt="Coach de Nirvana Box" class="img-coach">
+        <div class="card-body">
+          <h3>Gonzalo</h3>
+          <p class="role">COACH de Crossfit</p>
+          <p>Certificaciones</p>
+        </div>
+    </article>
+  </div>
+</section>
+
+    <!-- Resultados -->
+    <section class="section container" id="nosotros">
+      <h2>Resultados reales, gente real</h2>
+      <div class="results">
+        <img class="img-resultado" src="./images/resultados.avif" alt="Resultados reales">
+        <div>
+          <h3>Tu transformación empieza aquí</h3>
+          <p>Cuenta aquí cómo es tu comunidad y cómo acompañas el progreso de cada persona.</p>
+          <a class="btn btn-sm" href="#testimonios">Ver historias</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Precios -->
+    <section class="section container" id="planes">
+      <h2>Planes de membresía</h2>
+      <div class="grid three plans">
+<article class="plan"><h3>Básico</h3><p class="price">$30<small>/mes</small></p><ul><li>Beneficio 1</li><li>Beneficio 2</li><li>Beneficio 3</li><li>Beneficio 4</li></ul><a class="btn" href="#contacto">Elegir plan</a></article>
+<article class="plan featured"><span class="badge">Más popular</span><h3>Premium</h3><p class="price">$40<small>/mes</small></p><ul><li>Beneficio 1</li><li>Beneficio 2</li><li>Beneficio 3</li><li>Beneficio 4</li></ul><a class="btn" href="#contacto">Elegir plan</a></article>
+<article class="plan"><h3>Elite</h3><p class="price">$60<small>/mes</small></p><ul><li>Beneficio 1</li><li>Beneficio 2</li><li>Beneficio 3</li><li>Beneficio 4</li></ul><a class="btn" href="#contacto">Elegir plan</a></article></div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="section container" id="testimonios">
+      <h2>Opiniones de miembros</h2>
+      <div class="grid three">
+<figure class="testimonial"><img class="avatar" src="./images/user.png" alt="Descripción de la imagen"><div><p class="stars" aria-label="5 de 5 estrellas">★★★★★</p><blockquote>Es un Box bastante bueno la verdad, me agrada mucho estar en el.</blockquote><figcaption>Nombre, miembro hace 4 años</figcaption></div></figure>
+<figure class="testimonial"><img class="avatar" src="./images/user.png" alt="Descripción de la imagen"><div><p class="stars" aria-label="5 de 5 estrellas">★★★★</p><blockquote>Se progresa bastante rapido</blockquote><figcaption>Nombre, miembro hace 1 año</figcaption></div></figure>
+<figure class="testimonial"><img class="avatar" src="./images/user.png" alt="Descripción de la imagen"><div><p class="stars" aria-label="5 de 5 estrellas">★★★★★</p><blockquote>Amo este BOX</blockquote><figcaption>Nombre, miembro hace 2 años</figcaption></div></figure></div>
+    </section>
+
+    <!-- Llamada a la accion -->
+    <section class="section container cta" id="contacto">
+      <h2>Empieza tu próximo capítulo</h2>
+      <p>Descubre tu potencial. Únete hoy y nota la diferencia.</p>
+      <a class="btn" href="#">Pide tu prueba aqui!</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-row">
+      <a href="#inicio" class="logo"><img src="./images/logo.png" alt="">Nirvana BOX</a>
+      <div class="social"><a href="https://www.instagram.com/nirvanabox_?bqrl=MTVjdTVpMDR3cnJmdw==">Instagram</a></div>
+    </div>
+  </footer>
+</body>
+</html>
